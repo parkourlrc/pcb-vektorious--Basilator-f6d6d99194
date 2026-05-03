@@ -1,0 +1,82 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Device:LED D?
+U 1 1 6092ECD1
+P 4650 2250
+F 0 "D?" H 4643 2467 50  0000 C CNN
+F 1 "LED" H 4643 2376 50  0000 C CNN
+F 2 "" H 4650 2250 50  0001 C CNN
+F 3 "~" H 4650 2250 50  0001 C CNN
+	1    4650 2250
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+12V #PWR?
+U 1 1 6092F00E
+P 6050 2250
+F 0 "#PWR?" H 6050 2100 50  0001 C CNN
+F 1 "+12V" H 6065 2423 50  0000 C CNN
+F 2 "" H 6050 2250 50  0001 C CNN
+F 3 "" H 6050 2250 50  0001 C CNN
+	1    6050 2250
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 6092F56D
+P 4200 2250
+F 0 "#PWR?" H 4200 2000 50  0001 C CNN
+F 1 "GND" H 4205 2077 50  0000 C CNN
+F 2 "" H 4200 2250 50  0001 C CNN
+F 3 "" H 4200 2250 50  0001 C CNN
+	1    4200 2250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 6093001F
+P 4950 2250
+F 0 "D?" H 4943 2467 50  0000 C CNN
+F 1 "LED" H 4943 2376 50  0000 C CNN
+F 2 "" H 4950 2250 50  0001 C CNN
+F 3 "~" H 4950 2250 50  0001 C CNN
+	1    4950 2250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 60931BB5
+P 5250 2250
+F 0 "D?" H 5243 2467 50  0000 C CNN
+F 1 "LED" H 5243 2376 50  0000 C CNN
+F 2 "" H 5250 2250 50  0001 C CNN
+F 3 "~" H 5250 2250 50  0001 C CNN
+	1    5250 2250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 60934AEC
+P 5550 2250
+F 0 "R?" V 5343 2250 50  0000 C CNN
+F 1 "R - 35 Ohm" V 5434 2250 50  0000 C CNN
+F 2 "" V 5480 2250 50  0001 C CNN
+F 3 "~" H 5550 2250 50  0001 C CNN
+	1    5550 2250
+	0    1    1    0   
+$EndComp
+$EndSCHEMATC
